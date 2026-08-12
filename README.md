@@ -1,4 +1,4 @@
-# Hola, soy Samuel Estrada Velasquez 👋
+# Hola, soy Samuel Estrada Velasquez (Therabyte)👋
 
 ### Analista de Datos & Business Intelligence
 
@@ -17,8 +17,10 @@ No me quedo en la superficie del reporte; profundizo en la estructura de los nú
 ---
 
 ## 🛠️ Herramientas y Tecnologías
-* **Lenguajes y Consultas:** SQL Avanzado, Python para análisis de datos.
-* **Visualización & BI:** Power BI (Estructuración de modelos de estrella, métricas DAX y dashboards interactivos).
+* **Google sheets(Exel):** Tablas dinámicas, Consultas SQL. 
+* **SQL Avanzado:** Windows Functions, PostgreSQL. 
+* **Python para análisis de datos:** Actualmente aprendiendo.
+* **Visualización & PowerBI:** Power BI (Estructuración de modelos de estrella, métricas DAX y dashboards interactivos).
 * **Fundamentos:** Arquitectura de datos versátil, análisis de métricas de negocio y optimización financiera.
 
 ---
