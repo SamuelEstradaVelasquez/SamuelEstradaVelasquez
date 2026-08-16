@@ -20,6 +20,7 @@ No me quedo en la superficie del reporte; profundizo en la estructura de los nú
 * **Google sheets(Exel):** Tablas dinámicas, Consultas SQL. 
 * **SQL Avanzado:** Windows Functions, PostgreSQL. 
 * **Python para análisis de datos:** Actualmente aprendiendo.
+* **Ingles:** Actualmente aprendiendo.
 * **Visualización & PowerBI:** Power BI (Estructuración de modelos de estrella, métricas DAX y dashboards interactivos).
 * **Fundamentos:** Arquitectura de datos versátil, análisis de métricas de negocio y optimización financiera.
 
