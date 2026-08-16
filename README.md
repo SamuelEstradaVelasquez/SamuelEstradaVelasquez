@@ -28,6 +28,7 @@ No me quedo en la superficie del reporte; profundizo en la estructura de los nú
 
 ## 📂 Proyectos Destacados
 *Aquí irán apareciendo los análisis reales del mercado que estaré desglosando en mis publicaciones.*
+https://github.com/SamuelEstradaVelasquez/superfinanciera-credit-risk-analytics.git
 
 ---
 📬 Puedes seguir mis análisis escritos y hallazgos del mercado en mi cuenta de **[LinkedIn](Aquí_irá_tu_enlace_de_LinkedIn_luego)**.
